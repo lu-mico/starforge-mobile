@@ -31,7 +31,7 @@ position = Vector2(620, 640)
 script = ExtResource("7_towerscript")
 tower_kind = "enemy"
 team = 1
-max_hp = 1200
+max_hp = 4200
 
 [node name="TowerSprite" type="Sprite2D" parent="EnemyTower"]
 texture_filter = 1
@@ -46,7 +46,7 @@ position = Vector2(100, 640)
 script = ExtResource("7_towerscript")
 tower_kind = "player"
 team = 0
-max_hp = 1200
+max_hp = 4200
 
 [node name="TowerSprite" type="Sprite2D" parent="PlayerTower"]
 texture_filter = 1
@@ -69,6 +69,8 @@ player_team = 0
 script = ExtResource("9_ai")
 lane_y = 640.0
 spawn_x = 560.0
+first_spawn_delay = 30.0
+spawn_interval = 18.0
 
 [node name="HUD" type="CanvasLayer" parent="."]
 
